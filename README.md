@@ -39,7 +39,7 @@ A two-page Power BI dashboard covering revenue, customer segments, card usage an
 | Customers | 10,293 |
 | Total customer income | 588M |
 | Transaction count | 667K |
-| Transaction amount | 45.5M |
+| Transaction amount | 46M |
 | Satisfaction score | 3.19 |
 | Delinquency rate | 6.06% |
 
